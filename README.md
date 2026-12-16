@@ -2,7 +2,7 @@
 
 Complete 100% implementation of **Supplier Purchase Order Hub (JAVA-P021)** built with **Java 17**, **Java Swing (`javax.swing`)**, **SQLite JDBC**, **Collections**, **Custom Exceptions**, **Stream API**, and **CSV Export**.
 
-## Features Implemented (All 5 CHO Functional Requirements + Attractive GUI)
+## Features Implemented 
 1. **Dashboard Overview:** Live KPI summary cards (Total Suppliers, Total Orders, Active/Pending Orders, Delayed Orders, Total Purchase Value) + Quick Overview.
 2. **Supplier Management (Full CRUD):** Register, View (`JTable` with live search), Update, and Delete suppliers with strict input validation.
 3. **Purchase Order Builder & Lifecycle (`DRAFT` -> `APPROVED`):** Create multi-product purchase orders for registered suppliers, view line items, and approve `DRAFT` orders.
